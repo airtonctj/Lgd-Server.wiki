@@ -1,1 +1,2 @@
-Welcome to the Lgd-Server wiki!
+Acompanhar wiki deste repositório
+https://github.com/samik3k/mu_online_lgnd
